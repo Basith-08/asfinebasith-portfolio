@@ -9,10 +9,10 @@ export default function HeroSection() {
           Sistem yang jelas, dari backend sampai pengalaman pengguna.
         </h1>
         <p className="hero-text">
-          Saya As Fine Basith, mahasiswa informatika dengan pengalaman sebagai Fullstack Developer
-          di PT Tata Informasi Asia. Saya berfokus pada pengembangan aplikasi web dengan Laravel,
-          Vue, React, dan Go, perancangan RESTful API, integrasi frontend-backend, desain database,
-          dan optimasi performa untuk kebutuhan sistem yang dipakai secara nyata.
+          Saya As Fine Basith, mahasiswa informatika dan Fullstack Developer yang berfokus pada
+          pengembangan aplikasi web dengan Laravel, Vue, React, dan Go, perancangan RESTful API,
+          integrasi frontend-backend, desain database, dan optimasi performa untuk kebutuhan sistem
+          yang dipakai secara nyata.
         </p>
 
         <div className="hero-actions">

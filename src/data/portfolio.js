@@ -15,7 +15,7 @@ export const aboutCards = [
   {
     title: "Pengalaman utama saya",
     description:
-      "Saya memiliki pengalaman sebagai Fullstack Developer di PT Tata Informasi Asia, dengan fokus pada pengembangan Learning Management System berbasis Laravel 11, Vue 3, PostgreSQL, Redis, Docker, dan GitLab CI/CD.",
+      "Saya memiliki pengalaman mengembangkan Learning Management System berbasis Laravel 11, Vue 3, PostgreSQL, Redis, Docker, dan GitLab CI/CD sebagai bagian dari perjalanan saya sebagai Fullstack Developer.",
   },
   {
     title: "Cara saya membangun sistem",
